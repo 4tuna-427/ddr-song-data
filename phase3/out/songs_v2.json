@@ -57358,12 +57358,12 @@
         "shock": "-"
       }
     },
-    "in_official_list": false,
+    "in_official_list": true,
     "in_current_dataset": true,
     "remy_page": "STOMP!!",
     "remy_match": "exact_norm",
     "phash_8": "84944de77199663e",
-    "jacket_url": null,
+    "jacket_url": "https://p.eagate.573.jp/game/ddr/ddrworld/images/binary_jk.html?img=IdPl6QoiqIl86iQ1QdIoDQdqlq98OIib&kind=1",
     "phash_16": "848794e34d29e74d31909932664c3edf6e74ec16609b2c61336d538dd337ad33",
     "id_status": "official",
     "availability": "standard",
