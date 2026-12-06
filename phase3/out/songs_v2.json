@@ -20520,9 +20520,9 @@
     "title": "ECHO",
     "artist": "Crusher-P",
     "version_current": "",
-    "version_remy_first_ddr": null,
-    "bpm": null,
-    "length": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "140",
+    "length": "2:02",
     "levels": {
       "sp_beginner": 2,
       "sp_basic": 6,
@@ -20534,11 +20534,50 @@
       "dp_expert": 12,
       "dp_challenge": null
     },
-    "notecounts": null,
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 92,
+        "freeze": 9
+      },
+      "sp_basic": {
+        "notes": 199,
+        "freeze": 2
+      },
+      "sp_difficult": {
+        "notes": 274,
+        "freeze": 1
+      },
+      "sp_expert": {
+        "notes": 385,
+        "freeze": 17
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 198,
+        "freeze": 2
+      },
+      "dp_difficult": {
+        "notes": 272,
+        "freeze": 1
+      },
+      "dp_expert": {
+        "notes": 385,
+        "freeze": 17
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
     "in_official_list": true,
     "in_current_dataset": true,
-    "remy_page": null,
-    "remy_match": null,
+    "remy_page": "ECHO",
+    "remy_match": "exact_norm",
     "phash_8": null,
     "jacket_url": "https://p.eagate.573.jp/game/ddr/ddrworld/images/binary_jk.html?img=bqQIdOqodII6b0boQb86D8bl61Dd6PI8&kind=1",
     "phash_16": null,
@@ -46615,9 +46654,9 @@
     "title": "ONESELF",
     "artist": "Twinfield feat. 初音ミク",
     "version_current": "",
-    "version_remy_first_ddr": null,
-    "bpm": null,
-    "length": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "160-170",
+    "length": "2:38",
     "levels": {
       "sp_beginner": 2,
       "sp_basic": 6,
@@ -46629,11 +46668,50 @@
       "dp_expert": 14,
       "dp_challenge": null
     },
-    "notecounts": null,
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 80,
+        "freeze": 0
+      },
+      "sp_basic": {
+        "notes": 258,
+        "freeze": 5
+      },
+      "sp_difficult": {
+        "notes": 415,
+        "freeze": 13
+      },
+      "sp_expert": {
+        "notes": 702,
+        "freeze": 23
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 260,
+        "freeze": 12
+      },
+      "dp_difficult": {
+        "notes": 409,
+        "freeze": 13
+      },
+      "dp_expert": {
+        "notes": 674,
+        "freeze": 25
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
     "in_official_list": true,
     "in_current_dataset": true,
-    "remy_page": null,
-    "remy_match": null,
+    "remy_page": "ONESELF",
+    "remy_match": "exact_norm",
     "phash_8": null,
     "jacket_url": "https://p.eagate.573.jp/game/ddr/ddrworld/images/binary_jk.html?img=ldPDb8D9iPi1d1DObb001d91Oi966oOI&kind=1",
     "phash_16": null,
