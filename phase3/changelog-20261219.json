@@ -1,0 +1,87 @@
+{
+  "run_date": "2026-12-19",
+  "added": [],
+  "id_migrations": [],
+  "updated": [],
+  "tombstoned": [
+    {
+      "id": "DblIbDd6lQQQoO9bloOI9iIqO1IiQoID",
+      "title": "BRILLIANT 2U",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "9OP0iqDD8PDIb8lblD0ol09oP1I1d9PO",
+      "title": "Happy",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "0lDDIlQ91lq6O16q9QQ681d6Db1l0oOb",
+      "title": "KEEP ON MOVIN'",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "Db6odqIqQ90PIDIlD1DIb8l09ol6qIDl",
+      "title": "No Tears Left to Cry",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "QO86biQ6lDOb8I0oD0i90bqi1ooIIi0O",
+      "title": "Shooting Star",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "OqIlb9PQIo0Io90PIQi6q86dO8iP19Oi",
+      "title": "ever snow",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "o1d0DDobPPPlq0l8Qli1d6ODI8ldo1qb",
+      "title": "シル・ヴ・プレジデント",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "dbod1o098DoibO0PoiPIiQ11Pdlqdoo9",
+      "title": "テレキャスタービーボーイ",
+      "deleted_at": "2026-11-24"
+    },
+    {
+      "id": "oQ8oqddQOObiq0ldo68i1d6o1IidObi6",
+      "title": "雫",
+      "deleted_at": "2026-11-24"
+    }
+  ],
+  "manual_maps_applied": [
+    {
+      "title": "CANDY♡",
+      "page": "CANDY (Riyu Kosaka)"
+    },
+    {
+      "title": "RЁVOLUTIФN",
+      "page": "REVOLUTION"
+    },
+    {
+      "title": "チルノのパーフェクトさんすう学園【ビートまりお】",
+      "page": "Cirno no perfect sansuu gakuen"
+    }
+  ],
+  "notecount_overrides": [
+    {
+      "id": "8ql0DIiI0D9D1OP0qb8olo9bIQdP0ddq",
+      "title": "Snow Garland Fairy",
+      "chart": "sp_expert",
+      "before": {
+        "notes": 593,
+        "freeze": 6
+      },
+      "after": {
+        "notes": 595,
+        "freeze": 6
+      }
+    }
+  ],
+  "enrichment_fills": {
+    "artist": 1481,
+    "bpm": 1484,
+    "notecounts": 1484
+  }
+}
