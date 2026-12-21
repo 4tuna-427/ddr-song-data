@@ -1,0 +1,92 @@
+{
+  "run_date": "2026-12-21",
+  "added": [],
+  "id_migrations": [],
+  "updated": [
+    {
+      "id": "IdQODl09O66oi0D0o61qdidI8q99Q0iP",
+      "title": "ハイパーダンスにゃんにゃん",
+      "fields": {
+        "sp_beginner": [
+          3,
+          2
+        ],
+        "sp_basic": [
+          6,
+          5
+        ],
+        "sp_difficult": [
+          11,
+          10
+        ],
+        "sp_expert": [
+          14,
+          13
+        ],
+        "dp_basic": [
+          6,
+          5
+        ],
+        "dp_difficult": [
+          11,
+          10
+        ],
+        "dp_expert": [
+          14,
+          13
+        ]
+      }
+    },
+    {
+      "id": "0bDqIO9Q0PPIPlPll1D8Pbol9O6DlPdb",
+      "title": "ラキラキ",
+      "fields": {
+        "dp_difficult": [
+          10,
+          11
+        ]
+      }
+    }
+  ],
+  "tombstoned": [
+    {
+      "id": "dbod1o098DoibO0PoiPIiQ11Pdlqdoo9",
+      "title": "テレキャスタービーボーイ",
+      "deleted_at": "2026-11-24"
+    }
+  ],
+  "manual_maps_applied": [
+    {
+      "title": "CANDY♡",
+      "page": "CANDY (Riyu Kosaka)"
+    },
+    {
+      "title": "RЁVOLUTIФN",
+      "page": "REVOLUTION"
+    },
+    {
+      "title": "チルノのパーフェクトさんすう学園【ビートまりお】",
+      "page": "Cirno no perfect sansuu gakuen"
+    }
+  ],
+  "notecount_overrides": [
+    {
+      "id": "8ql0DIiI0D9D1OP0qb8olo9bIQdP0ddq",
+      "title": "Snow Garland Fairy",
+      "chart": "sp_expert",
+      "before": {
+        "notes": 593,
+        "freeze": 6
+      },
+      "after": {
+        "notes": 595,
+        "freeze": 6
+      }
+    }
+  ],
+  "enrichment_fills": {
+    "artist": 1484,
+    "bpm": 1484,
+    "notecounts": 1484
+  }
+}
