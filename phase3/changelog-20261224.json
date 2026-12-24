@@ -1,0 +1,68 @@
+{
+  "run_date": "2026-12-24",
+  "added": [
+    {
+      "id": "9D9O9dOI180Qd0q6qbIlIO1O8io9Oi1I",
+      "title": "レータイスパークEx",
+      "source": "official"
+    },
+    {
+      "id": "6I1i8b0qi6Oql8Qbb11OO819POQd6PoI",
+      "title": "FIRE IN MY HEART",
+      "source": "official"
+    },
+    {
+      "id": "Q01DlibO1iQqIPOllQlq1ODI6dobDDPb",
+      "title": "Paranoia",
+      "source": "official"
+    },
+    {
+      "id": "8Pi16q88DoQQ6dl9qoDd0qIIqoIIb0QI",
+      "title": "Starlight Dance Floor",
+      "source": "official"
+    }
+  ],
+  "id_migrations": [],
+  "updated": [],
+  "tombstoned": [
+    {
+      "id": "dbod1o098DoibO0PoiPIiQ11Pdlqdoo9",
+      "title": "テレキャスタービーボーイ",
+      "deleted_at": "2026-11-24"
+    }
+  ],
+  "manual_maps_applied": [
+    {
+      "title": "CANDY♡",
+      "page": "CANDY (Riyu Kosaka)"
+    },
+    {
+      "title": "RЁVOLUTIФN",
+      "page": "REVOLUTION"
+    },
+    {
+      "title": "チルノのパーフェクトさんすう学園【ビートまりお】",
+      "page": "Cirno no perfect sansuu gakuen"
+    }
+  ],
+  "notecount_overrides": [
+    {
+      "id": "8ql0DIiI0D9D1OP0qb8olo9bIQdP0ddq",
+      "title": "Snow Garland Fairy",
+      "chart": "sp_expert",
+      "before": {
+        "notes": 593,
+        "freeze": 6
+      },
+      "after": {
+        "notes": 595,
+        "freeze": 6
+      }
+    }
+  ],
+  "enrichment_fills": {
+    "artist": 1488,
+    "bpm": 1484,
+    "notecounts": 1484
+  }
+}
