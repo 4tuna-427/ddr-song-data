@@ -8657,9 +8657,27 @@
   "source": "remy",
   "v": 2
  },
+ "remy-black-or-red": {
+  "bytes": 26377,
+  "sha256": "b2c5db69bc524e37bd9159e157406ca86adf868591ca33703ba79c07da1c5a3e",
+  "source": "remy",
+  "v": 2
+ },
  "remy-bring-me-back": {
   "bytes": 27049,
   "sha256": "9ac98a5836efe92405a93a9ce8d44a900fdf32b3d4967bde4071e864595d6ce5",
+  "source": "remy",
+  "v": 2
+ },
+ "remy-damage-per-second": {
+  "bytes": 15934,
+  "sha256": "bf2e4effb5360f3f96d4759751fdc29c885cb814aaa3ff203809e00c5e006e82",
+  "source": "remy",
+  "v": 2
+ },
+ "remy-dear-deer": {
+  "bytes": 16878,
+  "sha256": "bd68c90c8a3ec07d6ec609d484c6d1bf4090865d0a1d31fe2aa3f6cdcc4bf73c",
   "source": "remy",
   "v": 2
  },
@@ -8699,9 +8717,33 @@
   "source": "remy",
   "v": 2
  },
+ "remy-jok3r": {
+  "bytes": 22205,
+  "sha256": "608542dd1c4a0852fe27362614d3f71fb2b986fa3678b52858c8c9f214a4e74b",
+  "source": "remy",
+  "v": 2
+ },
+ "remy-kurakuru": {
+  "bytes": 31237,
+  "sha256": "1b065c7fd0bf2b0edeba213398db2a7c5ec6b0e910020948ddd9b90d36ac7f1c",
+  "source": "remy",
+  "v": 2
+ },
  "remy-liquid-style": {
   "bytes": 26539,
   "sha256": "83bb2c7afec265abee71e67a6e5949d81ab14c815ce8c06c17f17977cb0390dc",
+  "source": "remy",
+  "v": 2
+ },
+ "remy-lo-fi-m": {
+  "bytes": 10295,
+  "sha256": "98c0d77f4d8b45fdac856cfad943f8e81c65ffadb372498acb51105fcc72f999",
+  "source": "remy",
+  "v": 2
+ },
+ "remy-midnight-city-warfare": {
+  "bytes": 23951,
+  "sha256": "a4e517c03e6d18f416337785dfc6f37091d142e4201165afcf69d9abefbca11d",
   "source": "remy",
   "v": 2
  },
@@ -8717,9 +8759,21 @@
   "source": "remy",
   "v": 2
  },
+ "remy-paradission": {
+  "bytes": 20693,
+  "sha256": "37432662ed9d9af33d46a494ee27407d6e19f211e6253a32ef48e81ab0ad7ea2",
+  "source": "remy",
+  "v": 2
+ },
  "remy-steps-for-victory-u1-heavy-metal-edition": {
   "bytes": 23730,
   "sha256": "b39b3d26595e855014d59b456ebfd5d38b6e73308e6d9272d2498c503a95aa87",
+  "source": "remy",
+  "v": 2
+ },
+ "remy-sulk": {
+  "bytes": 14728,
+  "sha256": "fda1b3086b2a2ddf347176fcb192aa08e13b741a0472caf71c6cd46d442d11ca",
   "source": "remy",
   "v": 2
  },

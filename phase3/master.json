@@ -9344,6 +9344,79 @@
     "jacket": true
   },
   {
+    "id": "remy-black-or-red",
+    "id_status": "provisional",
+    "title": "Black or Red?",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "157",
+    "length": "1:54",
+    "levels": {
+      "sp_beginner": 2,
+      "sp_basic": 6,
+      "sp_difficult": 10,
+      "sp_expert": 14,
+      "sp_challenge": 16,
+      "dp_basic": 6,
+      "dp_difficult": 11,
+      "dp_expert": 14,
+      "dp_challenge": 16
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 67,
+        "freeze": 0
+      },
+      "sp_basic": {
+        "notes": 193,
+        "freeze": 13
+      },
+      "sp_difficult": {
+        "notes": 307,
+        "freeze": 17
+      },
+      "sp_expert": {
+        "notes": 416,
+        "freeze": 33
+      },
+      "sp_challenge": {
+        "notes": 699,
+        "freeze": 13,
+        "shock": 0
+      },
+      "dp_basic": {
+        "notes": 187,
+        "freeze": 15
+      },
+      "dp_difficult": {
+        "notes": 306,
+        "freeze": 17
+      },
+      "dp_expert": {
+        "notes": 420,
+        "freeze": 33
+      },
+      "dp_challenge": {
+        "notes": 642,
+        "freeze": 15,
+        "shock": 0
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Black or Red?",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
     "id": "8IdlOq1qI8OO1PP88I6olPiI6IqqqIIO",
     "title": "Blew My Mind",
     "artist": "Sota F.",
@@ -10435,6 +10508,79 @@
     "jacket": true
   },
   {
+    "id": "remy-butterfly-twist",
+    "id_status": "provisional",
+    "title": "Butterfly Twist",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "160",
+    "length": "2:06",
+    "levels": {
+      "sp_beginner": 2,
+      "sp_basic": 7,
+      "sp_difficult": 9,
+      "sp_expert": 14,
+      "sp_challenge": 17,
+      "dp_basic": 7,
+      "dp_difficult": 10,
+      "dp_expert": 14,
+      "dp_challenge": 17
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 80,
+        "freeze": 8
+      },
+      "sp_basic": {
+        "notes": 191,
+        "freeze": 21
+      },
+      "sp_difficult": {
+        "notes": 278,
+        "freeze": 39
+      },
+      "sp_expert": {
+        "notes": 465,
+        "freeze": 42
+      },
+      "sp_challenge": {
+        "notes": 607,
+        "freeze": 114,
+        "shock": 0
+      },
+      "dp_basic": {
+        "notes": 190,
+        "freeze": 21
+      },
+      "dp_difficult": {
+        "notes": 270,
+        "freeze": 39
+      },
+      "dp_expert": {
+        "notes": 457,
+        "freeze": 44
+      },
+      "dp_challenge": {
+        "notes": 562,
+        "freeze": 115,
+        "shock": 0
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Butterfly Twist",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": false
+  },
+  {
     "id": "0P6PI0QP9b91QOlIibodd9IO90PbQO6I",
     "title": "Bye or not",
     "artist": "PSYQUI feat. mikanzil",
@@ -11090,6 +11236,79 @@
     "updated_at": "",
     "deleted_at": "",
     "jacket": true
+  },
+  {
+    "id": "remy-carnivorous",
+    "id_status": "provisional",
+    "title": "CARNIVOROUS",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "170",
+    "length": "1:57",
+    "levels": {
+      "sp_beginner": 2,
+      "sp_basic": 6,
+      "sp_difficult": 11,
+      "sp_expert": 15,
+      "sp_challenge": null,
+      "dp_basic": 6,
+      "dp_difficult": 11,
+      "dp_expert": 15,
+      "dp_challenge": null
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 88,
+        "freeze": 2
+      },
+      "sp_basic": {
+        "notes": 188,
+        "freeze": 20
+      },
+      "sp_difficult": {
+        "notes": 328,
+        "freeze": 41
+      },
+      "sp_expert": {
+        "notes": 510,
+        "freeze": 23
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 185,
+        "freeze": 22
+      },
+      "dp_difficult": {
+        "notes": 327,
+        "freeze": 42
+      },
+      "dp_expert": {
+        "notes": 508,
+        "freeze": 22
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "CARNIVOROUS",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": false
   },
   {
     "id": "i0bdP6II6dqb6lbQQ9q9OQq68i1qPddO",
@@ -17301,6 +17520,79 @@
     "jacket": false
   },
   {
+    "id": "remy-damage-per-second",
+    "id_status": "provisional",
+    "title": "Damage Per Second",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "177 (beatmania IIDX), 88-177 (DanceDanceRevolution)",
+    "length": "1:58",
+    "levels": {
+      "sp_beginner": 4,
+      "sp_basic": 8,
+      "sp_difficult": 11,
+      "sp_expert": 15,
+      "sp_challenge": 16,
+      "dp_basic": 8,
+      "dp_difficult": 11,
+      "dp_expert": 15,
+      "dp_challenge": 16
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 100,
+        "freeze": 12
+      },
+      "sp_basic": {
+        "notes": 234,
+        "freeze": 22
+      },
+      "sp_difficult": {
+        "notes": 375,
+        "freeze": 21
+      },
+      "sp_expert": {
+        "notes": 549,
+        "freeze": 21
+      },
+      "sp_challenge": {
+        "notes": 614,
+        "freeze": 18,
+        "shock": 0
+      },
+      "dp_basic": {
+        "notes": 234,
+        "freeze": 22
+      },
+      "dp_difficult": {
+        "notes": 372,
+        "freeze": 21
+      },
+      "dp_expert": {
+        "notes": 535,
+        "freeze": 21
+      },
+      "dp_challenge": {
+        "notes": 634,
+        "freeze": 19,
+        "shock": 0
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Damage Per Second",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
     "id": "l08OoDq6P9DIQo1Po0Pdd80qoq6QID9o",
     "title": "DanRevoAthlon",
     "artist": "アツムワンダフル",
@@ -18602,6 +18894,79 @@
     "id_status": "official",
     "availability": "standard",
     "created_at": "",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
+    "id": "remy-dear-deer",
+    "id_status": "provisional",
+    "title": "Dear Deer",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "185 (DanceDanceRevolution BEGINNER and BASIC, SOUND VOLTEX, ポラリスコード), 93-185 (other DanceDanceRevolution difficulties)",
+    "length": "2:00",
+    "levels": {
+      "sp_beginner": 3,
+      "sp_basic": 7,
+      "sp_difficult": 10,
+      "sp_expert": 14,
+      "sp_challenge": 17,
+      "dp_basic": 7,
+      "dp_difficult": 10,
+      "dp_expert": 14,
+      "dp_challenge": 17
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 92,
+        "freeze": 4
+      },
+      "sp_basic": {
+        "notes": 226,
+        "freeze": 32
+      },
+      "sp_difficult": {
+        "notes": 324,
+        "freeze": 55
+      },
+      "sp_expert": {
+        "notes": 487,
+        "freeze": 66
+      },
+      "sp_challenge": {
+        "notes": 678,
+        "freeze": 36,
+        "shock": 119
+      },
+      "dp_basic": {
+        "notes": 225,
+        "freeze": 32
+      },
+      "dp_difficult": {
+        "notes": 320,
+        "freeze": 54
+      },
+      "dp_expert": {
+        "notes": 448,
+        "freeze": 72
+      },
+      "dp_challenge": {
+        "notes": 659,
+        "freeze": 29,
+        "shock": 124
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Dear Deer",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
     "updated_at": "",
     "deleted_at": "",
     "jacket": true
@@ -23285,11 +23650,11 @@
   {
     "id": "6I1i8b0qi6Oql8Qbb11OO819POQd6PoI",
     "title": "FIRE IN MY HEART",
-    "artist": "",
+    "artist": "Spacelectro",
     "version_current": "",
-    "version_remy_first_ddr": null,
-    "bpm": null,
-    "length": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "65-131 (DanceDanceRevolution), 131-132 (SOUND VOLTEX)",
+    "length": "2:05",
     "levels": {
       "sp_beginner": 2,
       "sp_basic": 4,
@@ -23301,11 +23666,50 @@
       "dp_expert": 13,
       "dp_challenge": null
     },
-    "notecounts": null,
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 58,
+        "freeze": 0
+      },
+      "sp_basic": {
+        "notes": 143,
+        "freeze": 4
+      },
+      "sp_difficult": {
+        "notes": 266,
+        "freeze": 8
+      },
+      "sp_expert": {
+        "notes": 445,
+        "freeze": 13
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 138,
+        "freeze": 8
+      },
+      "dp_difficult": {
+        "notes": 253,
+        "freeze": 8
+      },
+      "dp_expert": {
+        "notes": 443,
+        "freeze": 13
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
     "in_official_list": false,
     "in_current_dataset": true,
-    "remy_page": null,
-    "remy_match": null,
+    "remy_page": "FIRE IN MY HEART",
+    "remy_match": "exact_norm",
     "phash_8": null,
     "jacket_url": null,
     "phash_16": null,
@@ -35585,6 +35989,79 @@
     "jacket": true
   },
   {
+    "id": "remy-jok3r",
+    "id_status": "provisional",
+    "title": "JOK3R",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "150",
+    "length": "1:59",
+    "levels": {
+      "sp_beginner": 3,
+      "sp_basic": 6,
+      "sp_difficult": 12,
+      "sp_expert": 15,
+      "sp_challenge": null,
+      "dp_basic": 6,
+      "dp_difficult": 12,
+      "dp_expert": 15,
+      "dp_challenge": null
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 79,
+        "freeze": 2
+      },
+      "sp_basic": {
+        "notes": 175,
+        "freeze": 6
+      },
+      "sp_difficult": {
+        "notes": 355,
+        "freeze": 21
+      },
+      "sp_expert": {
+        "notes": 545,
+        "freeze": 15
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 179,
+        "freeze": 6
+      },
+      "dp_difficult": {
+        "notes": 359,
+        "freeze": 20
+      },
+      "dp_expert": {
+        "notes": 543,
+        "freeze": 15
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "JOK3R",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
     "id": "bQI1dIlIObIIQood96O9q9iO8li11OO9",
     "title": "JOKER",
     "artist": "Royz",
@@ -40038,6 +40515,79 @@
     "jacket": true
   },
   {
+    "id": "remy-lo-fi-m",
+    "id_status": "provisional",
+    "title": "Lo-Fi-M",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "140",
+    "length": "1:59",
+    "levels": {
+      "sp_beginner": 2,
+      "sp_basic": 6,
+      "sp_difficult": 10,
+      "sp_expert": 14,
+      "sp_challenge": null,
+      "dp_basic": 7,
+      "dp_difficult": 10,
+      "dp_expert": 14,
+      "dp_challenge": null
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 74,
+        "freeze": 5
+      },
+      "sp_basic": {
+        "notes": 198,
+        "freeze": 15
+      },
+      "sp_difficult": {
+        "notes": 288,
+        "freeze": 20
+      },
+      "sp_expert": {
+        "notes": 486,
+        "freeze": 39
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 194,
+        "freeze": 15
+      },
+      "dp_difficult": {
+        "notes": 285,
+        "freeze": 20
+      },
+      "dp_expert": {
+        "notes": 469,
+        "freeze": 43
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Lo-Fi-M",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
     "id": "D6IQ1O1D00D1o8IQq0O9qqIibqDiiO0i",
     "title": "London EVOLVED ver.A",
     "artist": "TAG underground",
@@ -43969,6 +44519,79 @@
     "id_status": "official",
     "availability": "standard",
     "created_at": "",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
+    "id": "remy-midnight-city-warfare",
+    "id_status": "provisional",
+    "title": "Midnight City Warfare",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "180",
+    "length": "2:00",
+    "levels": {
+      "sp_beginner": 4,
+      "sp_basic": 8,
+      "sp_difficult": 12,
+      "sp_expert": 16,
+      "sp_challenge": 17,
+      "dp_basic": 8,
+      "dp_difficult": 12,
+      "dp_expert": 16,
+      "dp_challenge": 18
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 112,
+        "freeze": 7
+      },
+      "sp_basic": {
+        "notes": 229,
+        "freeze": 15
+      },
+      "sp_difficult": {
+        "notes": 402,
+        "freeze": 9
+      },
+      "sp_expert": {
+        "notes": 570,
+        "freeze": 47
+      },
+      "sp_challenge": {
+        "notes": 670,
+        "freeze": 37,
+        "shock": 0
+      },
+      "dp_basic": {
+        "notes": 221,
+        "freeze": 13
+      },
+      "dp_difficult": {
+        "notes": 381,
+        "freeze": 15
+      },
+      "dp_expert": {
+        "notes": 575,
+        "freeze": 48
+      },
+      "dp_challenge": {
+        "notes": 649,
+        "freeze": 43,
+        "shock": 0
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Midnight City Warfare",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
     "updated_at": "",
     "deleted_at": "",
     "jacket": true
@@ -50836,13 +51459,86 @@
     "jacket": true
   },
   {
+    "id": "remy-paradission",
+    "id_status": "provisional",
+    "title": "Paradission",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "154",
+    "length": "2:00",
+    "levels": {
+      "sp_beginner": 3,
+      "sp_basic": 8,
+      "sp_difficult": 12,
+      "sp_expert": 16,
+      "sp_challenge": null,
+      "dp_basic": 8,
+      "dp_difficult": 12,
+      "dp_expert": 16,
+      "dp_challenge": null
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 85,
+        "freeze": 7
+      },
+      "sp_basic": {
+        "notes": 203,
+        "freeze": 16
+      },
+      "sp_difficult": {
+        "notes": 361,
+        "freeze": 17
+      },
+      "sp_expert": {
+        "notes": 624,
+        "freeze": 39
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 201,
+        "freeze": 17
+      },
+      "dp_difficult": {
+        "notes": 347,
+        "freeze": 17
+      },
+      "dp_expert": {
+        "notes": 611,
+        "freeze": 39
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Paradission",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
     "id": "Q01DlibO1iQqIPOllQlq1ODI6dobDDPb",
     "title": "Paranoia",
-    "artist": "",
+    "artist": "DiGiTAL WiNG feat. 花たん",
     "version_current": "",
-    "version_remy_first_ddr": null,
-    "bpm": null,
-    "length": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "150",
+    "length": "2:06",
     "levels": {
       "sp_beginner": 2,
       "sp_basic": 6,
@@ -50854,11 +51550,50 @@
       "dp_expert": 15,
       "dp_challenge": null
     },
-    "notecounts": null,
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 70,
+        "freeze": 0
+      },
+      "sp_basic": {
+        "notes": 252,
+        "freeze": 18
+      },
+      "sp_difficult": {
+        "notes": 439,
+        "freeze": 62
+      },
+      "sp_expert": {
+        "notes": 618,
+        "freeze": 37
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 247,
+        "freeze": 18
+      },
+      "dp_difficult": {
+        "notes": 415,
+        "freeze": 60
+      },
+      "dp_expert": {
+        "notes": 601,
+        "freeze": 38
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
     "in_official_list": false,
     "in_current_dataset": true,
-    "remy_page": null,
-    "remy_match": null,
+    "remy_page": "Paranoia (DiGiTAL WiNG feat. HaNaTan)",
+    "remy_match": "exact_norm_disambiguated",
     "phash_8": null,
     "jacket_url": null,
     "phash_16": null,
@@ -63642,11 +64377,11 @@
   {
     "id": "8Pi16q88DoQQ6dl9qoDd0qIIqoIIb0QI",
     "title": "Starlight Dance Floor",
-    "artist": "",
+    "artist": "発熱巫女～ず",
     "version_current": "",
-    "version_remy_first_ddr": null,
-    "bpm": null,
-    "length": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "128",
+    "length": "1:50",
     "levels": {
       "sp_beginner": 1,
       "sp_basic": 5,
@@ -63658,11 +64393,50 @@
       "dp_expert": 13,
       "dp_challenge": 16
     },
-    "notecounts": null,
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 41,
+        "freeze": 0
+      },
+      "sp_basic": {
+        "notes": 167,
+        "freeze": 6
+      },
+      "sp_difficult": {
+        "notes": 298,
+        "freeze": 22
+      },
+      "sp_expert": {
+        "notes": 420,
+        "freeze": 32
+      },
+      "sp_challenge": {
+        "notes": 590,
+        "freeze": 3,
+        "shock": 0
+      },
+      "dp_basic": {
+        "notes": 165,
+        "freeze": 6
+      },
+      "dp_difficult": {
+        "notes": 297,
+        "freeze": 22
+      },
+      "dp_expert": {
+        "notes": 413,
+        "freeze": 32
+      },
+      "dp_challenge": {
+        "notes": 586,
+        "freeze": 3,
+        "shock": 0
+      }
+    },
     "in_official_list": false,
     "in_current_dataset": true,
-    "remy_page": null,
-    "remy_match": null,
+    "remy_page": "Starlight Dance Floor",
+    "remy_match": "exact_norm",
     "phash_8": null,
     "jacket_url": null,
     "phash_16": null,
@@ -65056,6 +65830,79 @@
     "id_status": "official",
     "availability": "standard",
     "created_at": "",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
+    "id": "remy-sulk",
+    "id_status": "provisional",
+    "title": "Sulk",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "150",
+    "length": "2:13",
+    "levels": {
+      "sp_beginner": 3,
+      "sp_basic": 5,
+      "sp_difficult": 10,
+      "sp_expert": 14,
+      "sp_challenge": null,
+      "dp_basic": 5,
+      "dp_difficult": 9,
+      "dp_expert": 14,
+      "dp_challenge": null
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 63,
+        "freeze": 4
+      },
+      "sp_basic": {
+        "notes": 177,
+        "freeze": 8
+      },
+      "sp_difficult": {
+        "notes": 290,
+        "freeze": 26
+      },
+      "sp_expert": {
+        "notes": 531,
+        "freeze": 10
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 169,
+        "freeze": 12
+      },
+      "dp_difficult": {
+        "notes": 283,
+        "freeze": 28
+      },
+      "dp_expert": {
+        "notes": 500,
+        "freeze": 10
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Sulk",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
     "updated_at": "",
     "deleted_at": "",
     "jacket": true
@@ -88849,6 +89696,79 @@
     "jacket": true
   },
   {
+    "id": "remy-kurakuru",
+    "id_status": "provisional",
+    "title": "クラクる♥",
+    "artist": "",
+    "version_current": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "148",
+    "length": "1:54",
+    "levels": {
+      "sp_beginner": 2,
+      "sp_basic": 4,
+      "sp_difficult": 9,
+      "sp_expert": 13,
+      "sp_challenge": null,
+      "dp_basic": 4,
+      "dp_difficult": 9,
+      "dp_expert": 13,
+      "dp_challenge": null
+    },
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 57,
+        "freeze": 14
+      },
+      "sp_basic": {
+        "notes": 127,
+        "freeze": 38
+      },
+      "sp_difficult": {
+        "notes": 245,
+        "freeze": 59
+      },
+      "sp_expert": {
+        "notes": 422,
+        "freeze": 46
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 125,
+        "freeze": 38
+      },
+      "dp_difficult": {
+        "notes": 234,
+        "freeze": 60
+      },
+      "dp_expert": {
+        "notes": 419,
+        "freeze": 48
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
+    "in_official_list": false,
+    "in_current_dataset": false,
+    "remy_page": "Kurakuru",
+    "remy_match": "remy_only",
+    "phash_8": null,
+    "phash_16": null,
+    "availability": "standard",
+    "jacket_url": null,
+    "created_at": "2026-12-27",
+    "updated_at": "",
+    "deleted_at": "",
+    "jacket": true
+  },
+  {
     "id": "q6iD8idqo69qIPl00IQidoq1o1o1d1b9",
     "title": "クリムゾンゲイト",
     "artist": "工藤吉三（ベイシスケイプ）",
@@ -95240,11 +96160,11 @@
   {
     "id": "9D9O9dOI180Qd0q6qbIlIO1O8io9Oi1I",
     "title": "レータイスパークEx",
-    "artist": "",
+    "artist": "ビートまりお（COOL&CREATE）",
     "version_current": "",
-    "version_remy_first_ddr": null,
-    "bpm": null,
-    "length": null,
+    "version_remy_first_ddr": "WORLD",
+    "bpm": "210",
+    "length": "2:36",
     "levels": {
       "sp_beginner": 4,
       "sp_basic": 7,
@@ -95256,11 +96176,50 @@
       "dp_expert": 15,
       "dp_challenge": null
     },
-    "notecounts": null,
+    "notecounts": {
+      "sp_beginner": {
+        "notes": 99,
+        "freeze": 25
+      },
+      "sp_basic": {
+        "notes": 242,
+        "freeze": 35
+      },
+      "sp_difficult": {
+        "notes": 456,
+        "freeze": 41
+      },
+      "sp_expert": {
+        "notes": 676,
+        "freeze": 65
+      },
+      "sp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      },
+      "dp_basic": {
+        "notes": 242,
+        "freeze": 35
+      },
+      "dp_difficult": {
+        "notes": 448,
+        "freeze": 41
+      },
+      "dp_expert": {
+        "notes": 660,
+        "freeze": 67
+      },
+      "dp_challenge": {
+        "notes": "-",
+        "freeze": "-",
+        "shock": "-"
+      }
+    },
     "in_official_list": false,
     "in_current_dataset": true,
-    "remy_page": null,
-    "remy_match": null,
+    "remy_page": "Reitai Spark Ex",
+    "remy_match": "exact_norm",
     "phash_8": null,
     "jacket_url": null,
     "phash_16": null,
