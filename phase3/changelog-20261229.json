@@ -2,52 +2,7 @@
   "run_date": "2026-12-29",
   "added": [],
   "id_migrations": [],
-  "updated": [
-    {
-      "id": "IdQODl09O66oi0D0o61qdidI8q99Q0iP",
-      "title": "ハイパーダンスにゃんにゃん",
-      "fields": {
-        "sp_beginner": [
-          3,
-          2
-        ],
-        "sp_basic": [
-          6,
-          5
-        ],
-        "sp_difficult": [
-          11,
-          10
-        ],
-        "sp_expert": [
-          14,
-          13
-        ],
-        "dp_basic": [
-          6,
-          5
-        ],
-        "dp_difficult": [
-          11,
-          10
-        ],
-        "dp_expert": [
-          14,
-          13
-        ]
-      }
-    },
-    {
-      "id": "0bDqIO9Q0PPIPlPll1D8Pbol9O6DlPdb",
-      "title": "ラキラキ",
-      "fields": {
-        "dp_difficult": [
-          10,
-          11
-        ]
-      }
-    }
-  ],
+  "updated": [],
   "tombstoned": [
     {
       "id": "dbod1o098DoibO0PoiPIiQ11Pdlqdoo9",
